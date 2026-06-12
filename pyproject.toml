@@ -1,0 +1,38 @@
+[project]
+name = "finaxis-pro"
+version = "1.0.0"
+description = "FinAxis Pro — a multi-page Streamlit financial terminal: dashboard, analyzer, portfolio risk, quant lab, financials, macro, news and reports."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "FinAxis Pro" }]
+keywords = ["streamlit", "finance", "stocks", "portfolio", "backtesting"]
+dependencies = [
+    "streamlit>=1.36",
+    "yfinance>=0.2.50",
+    "plotly>=5.20",
+    "pandas>=2.1",
+    "numpy>=1.26",
+]
+
+[project.scripts]
+finaxis-pro = "finaxis_pro.cli:main"
+
+[project.urls]
+Homepage = "https://example.com/finaxis-pro"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finaxis_pro"]
+
+[tool.ruff]
+line-length = 110
