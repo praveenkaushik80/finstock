@@ -23,6 +23,14 @@ The app opens at http://localhost:8501. Pass any Streamlit flag through, e.g.:
 uv run finaxis-pro --server.port 9000
 ```
 
+
+## Deploying to Streamlit Community Cloud
+
+Set the **main file path to `app.py`** in the deploy settings. `app.py` detects
+that Streamlit Cloud is already running a server and registers the pages via
+`st.navigation` instead of trying to launch a second runtime. Dependencies are
+read from `pyproject.toml`/`uv.lock` (or `requirements.txt` as a fallback).
+
 ## Other ways to run
 
 ```bash

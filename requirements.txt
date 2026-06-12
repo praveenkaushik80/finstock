@@ -1,0 +1,7 @@
+# Used by Streamlit Community Cloud if it doesn't pick up pyproject.toml.
+# Local/dev installs should use uv:  uv sync
+streamlit>=1.36
+yfinance>=0.2.50
+plotly>=5.20
+pandas>=2.1
+numpy>=1.26
